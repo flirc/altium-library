@@ -1,4 +1,10 @@
 [ProjectGroup]
 Version=1.0
 [Project1]
-ProjectPath=Flirc Library.LibPkg
+ProjectPath=..\..\..\..\Public\Documents\Altium\SAIL_M1_A02\SAIL_M1_A02.PrjPcb
+[Project2]
+ProjectPath=Library Files\Library Files.PrjPcb
+[Project3]
+ProjectPath=..\boards\FLIRCV2-FIRETV\FLIRCV2-FIRETV-A03\flircv2-firetv-a03.PrjPcb
+[Project4]
+ProjectPath=..\boards\BM-SAM\BM-SAM-A05\bm-sam-a05.PrjPcb
